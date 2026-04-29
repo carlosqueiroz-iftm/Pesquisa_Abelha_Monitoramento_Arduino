@@ -1,3 +1,6 @@
+// Versão apos Fernanda
+// Inicio Pesquisa 2025 - Victor Caua
+
 #include <LiquidCrystal.h>
 #include <Adafruit_Sensor.h>
 #include <DHT.h>
